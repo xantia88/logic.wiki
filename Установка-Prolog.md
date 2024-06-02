@@ -36,4 +36,6 @@ Prolog является языком программирования, у нег
   halt.
 ```
 
-![image](https://github.com/xantia88/logic/assets/52062122/e684e0d5-923b-42f7-aae3-72e787191632)
+Ниже скрин:
+
+![image](https://github.com/xantia88/logic/assets/52062122/8d092935-1faa-447b-afaf-1bd1308cae0a)
