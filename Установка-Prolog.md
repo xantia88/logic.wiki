@@ -39,3 +39,16 @@ Prolog является языком программирования, у нег
 Ниже скрин:
 
 ![image](https://github.com/xantia88/logic/assets/52062122/8d092935-1faa-447b-afaf-1bd1308cae0a)
+
+
+## Ссылки 
+  
+  Основной сайт  
+  https://www.swi-prolog.org/
+
+  Среда для web  
+  https://swish.swi-prolog.org/
+
+  Хорошая книга:  
+  Язык PROLOG (Пролог): алгоритмы искусственного интеллекта, Иван Братко  
+  https://www.williamspublishing.com/Books/978-5-8459-0664-9.html
