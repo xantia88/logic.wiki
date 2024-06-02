@@ -41,7 +41,7 @@ Prolog является языком программирования, у нег
 ![image](https://github.com/xantia88/logic/assets/52062122/8d092935-1faa-447b-afaf-1bd1308cae0a)
 
 
-## Ссылки 
+# Ссылки 
   
   Основной сайт  
   https://www.swi-prolog.org/
